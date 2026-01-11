@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700&display=swap');
+/*Colors*/
+/*Neutral*/
+:root {
+--Gray50:hsl(0, 0%, 98%);
+--Gray500:hsl(0, 0%, 41%);
+--Gray950:hsl(0, 0%, 8%)
+
+--Font size (paragraph): 18px
+
+/*Font*/
+
+- Family: [Epilogue]()
+- Weights: 500, 700
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Epilogue', sans-serif;
+    
+}
